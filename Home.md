@@ -1,10 +1,10 @@
 # SEQUENCE in MYSQL 
 
-  1. A sequence is a user created database object that can be shared by multiple users to generate integers.
-  1. Can automatically generates unique numbers.
-  1. It is sharable object.
-  1. Used to create Primary Key Values.
-  1. Primary Key Values contain only 'Unique' and 'Not Null' values.
+  *  A sequence is a user created database object that can be shared by multiple users to generate integers.
+  *  Can automatically generates unique numbers.
+  *  It is sharable object.
+  *  Used to create Primary Key Values.
+  *  Primary Key Values contain only 'Unique' and 'Not Null' values.
 
   ## Different Features of Sequences 
 
