@@ -11,8 +11,8 @@
    CREATE SEQUENCE sequence_name
    START WITH initial_value
    INCREAMENT BY increment_value
-   MINVALUE minimum_value
-   MAXVALUE maximum_value
+   MINVALUE minimum value
+   MAXVALUE maximum value
    CYCLE | NOCYCLE ;
 
   ## Example : 
