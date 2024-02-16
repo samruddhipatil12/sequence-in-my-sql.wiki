@@ -8,11 +8,11 @@
 
   ## Syntax 
      
-   CREATE SEQUENCE sequence name
-   START WITH initial value
-   INCREAMENT BY increment value
+   CREATE SEQUENCE sequence_name
+   START WITH initial_value
+   INCREMENT BY increment_value
    MINVALUE minimum value
    MAXVALUE maximum value
-   CYCLE | NOCYCLE ;
+   CYCLE|NOCYCLE ;
 
   ## Example : 
