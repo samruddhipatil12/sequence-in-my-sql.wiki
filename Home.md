@@ -6,6 +6,18 @@
   1. Used to create Primary Key Values.
   1. Primary Key Values contain only 'Unique' and 'Not Null' values.
 
+  ## Different Features of Sequences 
+
+  1. It may be in ascending or descending order.
+  1. It can be used for multiple tables.
+  1. Sequence numbers are stored and generated independently of tables.
+  1. It saves time by reducing application code.
+  1. It is used to generate unique integers.
+It is used to create an auto number field.
+Useful when you need to create a unique number to act as a primary key.
+Oracle provides an object called a Sequence that can generate numeric values. The value generated can have maximum of 38 digits
+Provide intervals between numbers.
+
   ## Syntax 
      
    CREATE SEQUENCE sequence_name
